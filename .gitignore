@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.agents/
+public/img/*.jpg
+!public/img/catalogo-og.jpg
+.env*
+!.env.example
+*.local
+
+# Configuración local e interna
+.vercel/
+.openai/
